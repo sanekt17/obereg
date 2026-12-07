@@ -12,11 +12,11 @@
 
 - Проверяет входящие **SMS, сообщения WhatsApp и Telegram и звонки** прямо на телефоне.
 - Когда приходит обман — «SMS от банка», «внук в беде», «звонок из Битуах Леуми» — показывает **красное предупреждение на весь экран** и кнопку «позвонить по НАСТОЯЩЕМУ номеру».
-- **Ничего не отправляет с телефона.** Проверка идёт на самом устройстве, без сервера. Мы не видим ваши сообщения.
+- **Ваши сообщения никогда не покидают телефон.** Проверка идёт на самом устройстве. Если вы подключите близкого человека, на его телефон попадают только четыре вещи: вид аферы и время, ваше секретное слово под замком, цифры за последние 7 дней и, если вы нажмёте «Спросить семью», ваша просьба и нажатые кнопки. Само сообщение не передаётся никогда.
 - Только предупреждает: не удаляет и не блокирует сообщения.
-- Все предупреждения бесплатны навсегда. Семейные функции (близкий человек в предупреждении, семейное секретное слово против подделки голоса) — 30 дней бесплатно, потом один платёж.
+- Все предупреждения и кнопка «Позвонить близкому» бесплатны навсегда. Семейная защита (уведомление близким, семейное секретное слово против подделки голоса, «Спросить семью») — 30 дней бесплатно, потом один платёж на всю семью.
 
-Сейчас идёт закрытое тестирование. Открытый выпуск в Google Play — **октябрь 2026**.
+**Скачать в Google Play:** https://play.google.com/store/apps/details?id=il.obereg.app&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme
 
 🎬 Видео (1 минута): https://www.youtube.com/watch?v=rmOFk5zMAcI
 
@@ -32,11 +32,11 @@
 
 - בודקת **SMS נכנסים, הודעות וואטסאפ וטלגרם ושיחות** ישירות בטלפון.
 - כשמגיעה הונאה — «SMS מהבנק», «הנכד בצרה», «שיחה מביטוח לאומי» — מציגה **אזהרה אדומה על כל המסך** וכפתור «להתקשר למספר האמיתי».
-- **שום דבר לא יוצא מהטלפון.** הבדיקה נעשית במכשיר עצמו, בלי שרת. אנחנו לא רואים את ההודעות שלכם.
+- **ההודעות שלכם לעולם לא עוזבות את הטלפון.** הבדיקה נעשית במכשיר עצמו. אם תחברו מישהו מהמשפחה, רק ארבעה דברים מגיעים לטלפון השני: סוג ההונאה והשעה, מילת הקוד הנעולה שלכם, המספרים של 7 הימים האחרונים, ואם תלחצו «לשאול את המשפחה», הבקשה שלכם והכפתורים שלחצתם. ההודעה עצמה לא נשלחת לעולם.
 - רק מזהירה: לא מוחקת ולא חוסמת הודעות.
-- כל האזהרות בחינם לתמיד. התכונות המשפחתיות (אדם קרוב באזהרה, מילת קוד משפחתית נגד זיוף קול) — 30 יום בחינם, ואז תשלום אחד.
+- כל האזהרות והכפתור «התקשרו לאדם קרוב» בחינם לתמיד. הגנה משפחתית (התראה למשפחה, מילת קוד משפחתית נגד זיוף קול, «לשאול את המשפחה») — 30 יום בחינם, ואז תשלום אחד לכל המשפחה.
 
-כרגע האפליקציה בבדיקה סגורה. השקה פתוחה ב-Google Play — **אוקטובר 2026**.
+**להורדה ב-Google Play:** https://play.google.com/store/apps/details?id=il.obereg.app&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme
 
 🎬 סרטון (דקה אחת): https://www.youtube.com/watch?v=R6T6J3DqRSA
 
@@ -52,11 +52,11 @@
 
 - Checks incoming **SMS, WhatsApp and Telegram messages and calls** right on the phone.
 - When a scam arrives — “an SMS from the bank”, “grandson in trouble”, “a call from Bituach Leumi” — it shows a **full-screen red warning** and a “Call the REAL number” button.
-- **Nothing leaves the phone.** Checking happens on the device itself, with no server. We never see your messages.
+- **Your messages never leave your phone.** Checking happens on the device itself. If you connect someone from your family, only four things go to their phone: the kind of scam and the time, your locked family word, your numbers for the last 7 days, and, if you tap Ask my family, your request and the buttons you tap. Never the message itself.
 - It only warns: it never deletes or blocks messages.
-- All warnings are free forever. Family features (a trusted person in the warning, a family safe word against voice cloning) are free for 30 days, then a one-time payment.
+- All warnings and the “Call my trusted person” button are free forever. Family protection (family alert, a family safe word against voice cloning, Ask my family) is free for 30 days, then one payment for the whole family.
 
-The app is in closed testing. Public release on Google Play — **October 2026**.
+**Get it on Google Play:** https://play.google.com/store/apps/details?id=il.obereg.app&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme
 
 🎬 Video (1 minute): https://www.youtube.com/watch?v=GqMTgW_YtsY
 
